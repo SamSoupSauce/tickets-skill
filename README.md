@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.jpg" alt="Tickets Skill Logo" width="240" />
+</p>
+
 # Tickets Skill (`tickets`)
 
 An autonomous ticket-based development workflow skill for AI coding agents (Google Antigravity, Claude Code, Codex CLI, Cursor, Windsurf, and other `SKILL.md`-compatible agents).
