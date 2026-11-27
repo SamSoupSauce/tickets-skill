@@ -110,12 +110,15 @@ git clone git@github.com:SamSoupSauce/tickets-skill.git .agents/skills/tickets
 
 ## Helper Utilities
 
-The skill includes helper scripts to list, validate, and inspect tickets in `tickets/`:
+The skill includes helper scripts to list, validate, and inspect tickets in `tickets/` as well as OS installers for Ubuntu LTS and macOS (OSX):
 
+- **Bash (Ubuntu LTS & macOS / OSX)**: `bash scripts/list_tickets.sh`
 - **Python**: `python scripts/list_tickets.py`
 - **PowerShell**: `pwsh scripts/list_tickets.ps1`
+- **Ubuntu LTS Installer**: `bash scripts/install_ubuntu.sh [--target <dir> | --claude | --gemini | --local]`
+- **macOS (OSX) Installer**: `bash scripts/install_osx.sh [--target <dir> | --claude | --gemini | --local]`
 
-Run with `--init` / `-Init` to automatically initialize an empty `tickets/` directory in the current repository.
+Run the list scripts with `--init` / `-Init` to automatically initialize an empty `tickets/` directory in the current repository.
 
 ---
 

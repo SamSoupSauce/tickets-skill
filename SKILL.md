@@ -32,7 +32,8 @@ This skill governs an autonomous ticket-driven development lifecycle where work 
 3. Otherwise, select the lowest-numbered pending ticket (`{nnnn}-{name_slug}.md`) that does not have `.complete.md` in its name.
 4. You can run the helper script bundled with this skill to inspect pending tickets:
    ```bash
-   python <skill-dir>/scripts/list_tickets.py
+   bash <skill-dir>/scripts/list_tickets.sh
+   # or: python <skill-dir>/scripts/list_tickets.py
    ```
    *(Or on PowerShell: `<skill-dir>/scripts/list_tickets.ps1`.)*
 
